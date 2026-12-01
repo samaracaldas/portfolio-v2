@@ -31,7 +31,7 @@ export const PROJECTS: readonly Project[] = [
   {
     id: 'the-dive',
     name: 'The Dive',
-    stack: ['Angular', 'TypeScript', 'SCSS'],
+    stack: ['Angular 20', 'TypeScript', 'Angular SSR', 'Signals', 'Jest', 'Leaflet'],
     live: 'https://divers-angular.vercel.app/',
     repo: 'https://github.com/samaracaldas/divers-angular',
   },

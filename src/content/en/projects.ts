@@ -47,17 +47,17 @@ export const projects: ProjectsDict = {
       },
     },
     'the-dive': {
-      summary: 'Landing page for a diving blog.',
+      summary: 'Diving blog and dive-site guide in Angular 20.',
       description:
-        'A landing page for a diving blog, designed to capture the calm and depth of the underwater world. Clean layout, strong typography and an atmosphere that pulls you in.',
-      visualAlt: 'Deep blue water with light rippling through it',
+        'A diving blog with Markdown posts and a map of dive sites in Brazil, with month-by-month water temperature and favourites. The page gets darker as you scroll down, with a depth gauge on the side.',
+      visualAlt: 'The Dive cover: a diver in blue water under the title "Prepare-se para os corais e além", with a depth gauge on the side',
       caseStudy: {
-        challenge: 'Convey the calm and depth of diving right above the fold of a blog.',
+        challenge: 'Turn an Angular 17 landing page into a real blog, with content, SEO and a guide that is actually useful to divers.',
         approach:
-          'An Angular 17 landing page with standalone components (header, navigation, about and footer), Remix Icon and strong typography over underwater photos.',
+          'Standalone, zoneless Angular 20 with signals and typed reactive forms. Markdown posts compiled at build time, 20 pages prerendered with Angular SSR and a Leaflet map loaded on demand.',
         decision:
-          'I wrote my own Angular scroll-reveal directive for the entrance animations, reused across components instead of an external script.',
-        outcome: 'A componentised, responsive structure ready to grow into a full blog, deployed on Vercel.',
+          'Filters and favourites only read the URL and localStorage after the first render, so the static HTML and hydration match. Scrolling becomes depth: the page darkens and the depth gauge follows.',
+        outcome: '48 Jest tests, about 100 KB of initial JS, JSON-LD and a sitemap, deployed on Vercel.',
       },
     },
   },

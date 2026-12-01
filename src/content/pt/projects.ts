@@ -47,17 +47,17 @@ export const projects: ProjectsDict = {
       },
     },
     'the-dive': {
-      summary: 'Landing page de blog de mergulho.',
+      summary: 'Blog e guia de mergulho em Angular 20.',
       description:
-        'Landing page para um blog de mergulho, pensada para transmitir a calma e a profundidade do mundo subaquático. Layout limpo, tipografia forte e uma atmosfera que puxa você para dentro.',
-      visualAlt: 'Água azul profunda com luz ondulando através dela',
+        'Blog de mergulho com posts em Markdown e um guia de pontos do Brasil no mapa, com temperatura da água mês a mês e favoritos. A página escurece conforme você desce, com um profundímetro na lateral.',
+      visualAlt: 'Capa do The Dive: mergulhador em água azul e o título "Prepare-se para os corais e além", com um profundímetro na lateral',
       caseStudy: {
-        challenge: 'Passar a calma e a profundidade do mergulho logo na primeira dobra de um blog.',
+        challenge: 'Transformar uma landing page em Angular 17 num blog de verdade, com conteúdo, SEO e um guia útil para quem mergulha.',
         approach:
-          'Landing page em Angular 17 com standalone components (header, navegação, sobre e rodapé), ícones Remix Icon e tipografia forte sobre fotos subaquáticas.',
+          'Angular 20 standalone e zoneless, com signals e formulários reativos tipados. Posts em Markdown convertidos no build, 20 páginas pré-renderizadas com Angular SSR e um mapa Leaflet carregado sob demanda.',
         decision:
-          'Criei uma diretiva Angular própria de scroll reveal para as animações de entrada, reaproveitada entre os componentes em vez de um script externo.',
-        outcome: 'Estrutura componentizada e responsiva, pronta para crescer para um blog completo, publicada na Vercel.',
+          'Filtros e favoritos só leem a URL e o localStorage depois do primeiro render, para o HTML estático e a hidratação baterem. A rolagem vira profundidade: a página escurece e o profundímetro acompanha.',
+        outcome: '48 testes com Jest, cerca de 100 KB de JS inicial, JSON-LD e sitemap, publicado na Vercel.',
       },
     },
   },
